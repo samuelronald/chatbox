@@ -256,3 +256,26 @@ npm run package:all
 ## License
 
 [LICENSE](./LICENSE)
+
+# Sudoku Compose (Android)
+
+Un jeu de Sudoku pour Android avec 4 niveaux (Débutant, Moyen, Pro, Expert), indices, mode notes, effacer, score et timer.
+
+## Compilation
+
+Prérequis: Android Studio (Arctic Fox+), JDK 17, SDK 34.
+
+1. Ouvrez ce dossier dans Android Studio
+2. Laissez Gradle synchroniser
+3. Lancez l’app sur un émulateur/appareil
+
+## Générer un APK
+
+- Build > Build Bundle(s) / APK(s) > Build APK(s)
+- L’APK Debug se trouve dans `app/build/outputs/apk/debug/`
+
+## Modules clés
+
+- `app/src/main/java/com/example/sudoku/engine/` moteur Sudoku (générateur/solveur)
+- `app/src/main/java/com/example/sudoku/viewmodel/` logique de jeu, score, timer, indices
+- `app/src/main/java/com/example/sudoku/ui/` UI Jetpack Compose
