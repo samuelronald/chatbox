@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="app_name">Sudoku</string>
+	<string name="new_game">Nouvelle partie</string>
+	<string name="beginner">Débutant</string>
+	<string name="intermediate">Moyen</string>
+	<string name="pro">Pro</string>
+	<string name="expert">Expert</string>
+	<string name="notes">Notes</string>
+	<string name="erase">Effacer</string>
+	<string name="hint">Indice</string>
+	<string name="errors">Erreurs</string>
+</resources>
